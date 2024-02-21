@@ -10,5 +10,9 @@ One of those innovations is the following move evaluation symbols.  These symbol
 * **"?" - Mistake.**  This move is a mistake and that it should not have been played. Mistakes often lead to loss of [tempo](https://en.wikipedia.org/wiki/Tempo_(chess)), material, or otherwise a worsening of the player's position. The nature of a mistake may be more strategic than tactical; in some cases, the move receiving a question mark may be one for which it is difficult to find a refutation. A move that overlooks a forthcoming brilliant [combination](https://en.wikipedia.org/wiki/Combination_(chess)) from the opponent would rarely receive more than one question mark, for example.
 * **"??" - Blunder.**  This is a very bad move that severely worsens the player's position. Typical moves that receive double question marks are those that overlook a [tactic](https://en.wikipedia.org/wiki/Tactics_(chess)) that wins substantial [material](https://en.wikipedia.org/wiki/Glossary_of_chess#material) or overlook a [checkmate](https://en.wikipedia.org/wiki/Checkmate). A "??"-worthy move usually results in an immediately lost position. Occasionally, the sign is used for a move that transforms a won position into a draw. Though more common among less experienced players, blunders occur at all levels of play.
 
-# To-do:
+# Lichess.org
+
+# Chess.com
+
+# To-do
 * Add some background on how lichess.org and/or chess.com calculate the above
