@@ -1,5 +1,5 @@
 # Chess Informant
-Chess Informant is a periodical that started publishing chess games in 1966.  It was the go-to source to find chess games played by master players and they introduced many innovations to how chess games were classified, shared and enjoyed by others (often across language barriers).
+Chess Informant is a periodical that started publishing chess games in 1966.  It was the go-to source to find chess games played by master players.  Chess Informant introduced many innovations to how chess games were classified (i.e. encyclopedia of chess openings), shared and enjoyed by others (often across language barriers).
 
 One of those innovations is the following move evaluation symbols.  These symbols were used to designate a move's quality based on the reviewer's (often a master player themself) assessment. (Source: https://en.wikipedia.org/wiki/Chess_annotation_symbols)
 
