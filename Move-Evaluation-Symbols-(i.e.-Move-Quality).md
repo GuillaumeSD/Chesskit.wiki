@@ -16,8 +16,9 @@ One of those innovations is the following move evaluation symbols.  These symbol
 * Blunder
 
 # Chess.com
+Source: https://support.chess.com/article/2965-how-are-moves-classified-what-is-a-blunder-or-brilliant-and-etc
 * Brilliant (!!)
-* Great (!)
+* Excellent (!)
 * Best
 * Good
 * Book
